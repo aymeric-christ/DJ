@@ -23,6 +23,6 @@ from app import views
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('signup/', views.SignUp),
+    path('', views.SignUp),
     path('bienvenue/', views.bienvenue, name='bienvenue'),
 ]

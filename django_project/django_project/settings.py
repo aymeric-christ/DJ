@@ -75,12 +75,8 @@ WSGI_APPLICATION = 'django_project.wsgi.application'
 
 DATABASES = {
     'default': {
-        'ENGINE': 'django.db.backends.mysql',
-        'NAME': 'db1',          # Nom de ta base RDS
-        'USER': 'admin',       # Ton utilisateur MySQL
-        'PASSWORD': 'ddjx1712',  # Ton mot de passe MySQL
-        'HOST': 'db1.cm32w0mqcnqo.us-east-1.rds.amazonaws.com',    # L’endpoint exact de ta RDS
-        'PORT': '3306',
+        'ENGINE': 'django.db.backends.sqlite3',
+        'NAME': BASE_DIR / 'db.sqlite3',
     }
 }
 
